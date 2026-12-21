@@ -50,7 +50,7 @@ function SocialLinkPill({ title, url, icon: Icon }: SocialLink) {
     <a
       href={url}
       target="_blank"
-      rel="noreferrer"
+      rel="noopener noreferrer"
       className="group inline-flex min-h-12 items-center gap-2.5 border border-[#1a1a1a]/12 bg-white px-4 py-2 text-sm font-medium tracking-[0.01em] text-[#1a1a1a] transition-all duration-300 hover:-translate-y-1 hover:border-[#d42216] hover:text-[#d42216]"
     >
       <Icon aria-hidden="true" className="h-4 w-4" />
@@ -77,7 +77,7 @@ export default function Home() {
               <span className="block text-[#d42216]">ELBI</span>
             </h1>
             <p className="mt-6 max-w-sm text-sm leading-6 text-[#222]/80">
-              Founded in 2026, User Experience (UX) Elbi is a community based in Los Banos, Laguna that is dedicated to the idea that design is a form of public service.
+              Founded in 2026, User Experience (UX) Elbi is a community based in Los Baños, Laguna that is dedicated to the idea that design is a form of public service.
             </p>
           </div>
 

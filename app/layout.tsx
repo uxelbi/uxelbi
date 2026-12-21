@@ -15,8 +15,30 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "UX Elbi",
-  description: "A User Experience (UX) community based in Los Baños, Laguna",
+  metadataBase: new URL("https://uxelbi.org"),
+  title: {
+    default: "UX Elbi (UX Los Baños)",
+    template: "%s | UX Elbi",
+  },
+  description:
+    "A User Experience (UX) community and socio-civic organization based in Los Baños, Laguna.",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    url: "https://uxelbi.org",
+    siteName: "UX Elbi",
+    title: "UX Elbi (UX Los Baños)",
+    description:
+      "A User Experience (UX) community and socio-civic organization based in Los Baños, Laguna.",
+  },
+  twitter: {
+    card: "summary",
+    title: "UX Elbi (UX Los Baños)",
+    description:
+      "A User Experience (UX) community and socio-civic organization based in Los Baños, Laguna.",
+  },
 };
 
 export default function RootLayout({
